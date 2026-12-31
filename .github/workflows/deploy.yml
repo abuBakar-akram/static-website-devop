@@ -47,4 +47,7 @@ jobs:
 
       - name: Deploy Website
         id: deployment
+        env:
+          WEBSITE_NAME: ${{ vars.portfolio }}
+          DEPLOY_TOKEN: ${{ secrets.DEPLOY_TOKEN }}
         uses: actions/deploy-pages@v4
